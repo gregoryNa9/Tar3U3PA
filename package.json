@@ -1,0 +1,12 @@
+{
+  "name": "tar3u3_karloschevez",
+  "version": "1.0.0",
+  "description": "## Qué es Micro-Blog Institucional es una pequeña aplicación web para publicar mensajes cortos (≤280 caracteres) visible para toda la comunidad de la universidad.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
